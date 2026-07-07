@@ -1,0 +1,49 @@
+{
+  "dataset_revision": "6e6a40aaade2129f70432f2156a6d24b63d72be3",
+  "task_name": "TwitterURLCorpus-VN",
+  "mteb_version": "2.10.11",
+  "scores": {
+    "test": [
+      {
+        "similarity_accuracy": 0.851881,
+        "similarity_f1": 0.748103,
+        "similarity_precision": 0.704541,
+        "similarity_recall": 0.797407,
+        "similarity_ap": 0.825329,
+        "cosine_accuracy": 0.851881,
+        "cosine_f1": 0.748103,
+        "cosine_precision": 0.704541,
+        "cosine_recall": 0.797407,
+        "cosine_ap": 0.825467,
+        "manhattan_accuracy": 0.85228,
+        "manhattan_f1": 0.749754,
+        "manhattan_precision": 0.715806,
+        "manhattan_recall": 0.787083,
+        "manhattan_ap": 0.827448,
+        "euclidean_accuracy": 0.851881,
+        "euclidean_f1": 0.748103,
+        "euclidean_precision": 0.704541,
+        "euclidean_recall": 0.797407,
+        "euclidean_ap": 0.825493,
+        "dot_accuracy": 0.851881,
+        "dot_f1": 0.748103,
+        "dot_precision": 0.704541,
+        "dot_recall": 0.797407,
+        "dot_ap": 0.825434,
+        "max_accuracy": 0.85228,
+        "max_f1": 0.749754,
+        "max_precision": 0.715806,
+        "max_recall": 0.797407,
+        "max_ap": 0.827448,
+        "main_score": 0.827448,
+        "hf_subset": "default",
+        "languages": [
+          "vie-Latn"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 182.49130964279175,
+  "kg_co2_emissions": null,
+  "date": 1783225268.261233
+}

@@ -1,0 +1,33 @@
+{
+  "dataset_revision": "7f7d4097979633181b2df3f73905218f74c4665d",
+  "task_name": "RedditClustering-VN",
+  "mteb_version": "2.10.11",
+  "scores": {
+    "test": [
+      {
+        "v_measure": 0.453957,
+        "v_measure_std": 0.057272,
+        "v_measures": [
+          0.316683,
+          0.544378,
+          0.424691,
+          0.491253,
+          0.45821,
+          0.446788,
+          0.507306,
+          0.469088,
+          0.436625,
+          0.444544
+        ],
+        "main_score": 0.453957,
+        "hf_subset": "default",
+        "languages": [
+          "vie-Latn"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 358.8819785118103,
+  "kg_co2_emissions": null,
+  "date": 1783226304.51185
+}

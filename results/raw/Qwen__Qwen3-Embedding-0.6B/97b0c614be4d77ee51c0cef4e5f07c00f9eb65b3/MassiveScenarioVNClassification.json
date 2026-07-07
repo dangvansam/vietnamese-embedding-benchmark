@@ -1,0 +1,140 @@
+{
+  "dataset_revision": "a82e282d9f5aec1a8cf7d868ce40f70669c16b89",
+  "task_name": "MassiveScenarioVNClassification",
+  "mteb_version": "2.10.11",
+  "scores": {
+    "test": [
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.711409,
+            "f1": 0.696682,
+            "f1_weighted": 0.711048,
+            "precision": 0.680766,
+            "precision_weighted": 0.7574,
+            "recall": 0.778734,
+            "recall_weighted": 0.711409,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.692953,
+            "f1": 0.669523,
+            "f1_weighted": 0.690721,
+            "precision": 0.65983,
+            "precision_weighted": 0.753293,
+            "recall": 0.762406,
+            "recall_weighted": 0.692953,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.701902,
+            "f1": 0.669794,
+            "f1_weighted": 0.704125,
+            "precision": 0.656334,
+            "precision_weighted": 0.759936,
+            "recall": 0.765809,
+            "recall_weighted": 0.701902,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.692953,
+            "f1": 0.659629,
+            "f1_weighted": 0.689439,
+            "precision": 0.652255,
+            "precision_weighted": 0.735787,
+            "recall": 0.738948,
+            "recall_weighted": 0.692953,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.686801,
+            "f1": 0.644434,
+            "f1_weighted": 0.678258,
+            "precision": 0.643342,
+            "precision_weighted": 0.745359,
+            "recall": 0.746478,
+            "recall_weighted": 0.686801,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.691834,
+            "f1": 0.657464,
+            "f1_weighted": 0.690779,
+            "precision": 0.647086,
+            "precision_weighted": 0.746242,
+            "recall": 0.749488,
+            "recall_weighted": 0.691834,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.677852,
+            "f1": 0.651101,
+            "f1_weighted": 0.675284,
+            "precision": 0.638047,
+            "precision_weighted": 0.717343,
+            "recall": 0.730778,
+            "recall_weighted": 0.677852,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.685682,
+            "f1": 0.663172,
+            "f1_weighted": 0.686985,
+            "precision": 0.658617,
+            "precision_weighted": 0.750141,
+            "recall": 0.751843,
+            "recall_weighted": 0.685682,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.722595,
+            "f1": 0.692375,
+            "f1_weighted": 0.718587,
+            "precision": 0.681513,
+            "precision_weighted": 0.759368,
+            "recall": 0.768218,
+            "recall_weighted": 0.722595,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.683445,
+            "f1": 0.658045,
+            "f1_weighted": 0.682131,
+            "precision": 0.649864,
+            "precision_weighted": 0.736028,
+            "recall": 0.748802,
+            "recall_weighted": 0.683445,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.694743,
+        "f1": 0.666222,
+        "f1_weighted": 0.692736,
+        "precision": 0.656765,
+        "precision_weighted": 0.74609,
+        "recall": 0.75415,
+        "recall_weighted": 0.694743,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.694743,
+        "hf_subset": "default",
+        "languages": [
+          "vie-Latn"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 17.857394456863403,
+  "kg_co2_emissions": null,
+  "date": 1783248374.358233
+}

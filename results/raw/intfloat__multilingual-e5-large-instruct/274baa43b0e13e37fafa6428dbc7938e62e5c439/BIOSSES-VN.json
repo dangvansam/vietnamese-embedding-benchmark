@@ -1,0 +1,27 @@
+{
+  "dataset_revision": "1dae4a6df91c0852680cd4ab48c8c1d8a9ed49b2",
+  "task_name": "BIOSSES-VN",
+  "mteb_version": "2.10.11",
+  "scores": {
+    "test": [
+      {
+        "pearson": 0.862892,
+        "spearman": 0.829862,
+        "cosine_pearson": 0.862892,
+        "cosine_spearman": 0.829862,
+        "manhattan_pearson": 0.84566,
+        "manhattan_spearman": 0.833224,
+        "euclidean_pearson": 0.846123,
+        "euclidean_spearman": 0.829862,
+        "main_score": 0.829862,
+        "hf_subset": "default",
+        "languages": [
+          "vie-Latn"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 0.19672584533691406,
+  "kg_co2_emissions": null,
+  "date": 1783213853.66687
+}

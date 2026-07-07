@@ -1,0 +1,33 @@
+{
+  "dataset_revision": "770e1b9029cd85c79410bc6df1528a43fc2b9ad1",
+  "task_name": "TwentyNewsgroupsClustering-VN",
+  "mteb_version": "2.10.11",
+  "scores": {
+    "test": [
+      {
+        "v_measure": 0.438276,
+        "v_measure_std": 0.022628,
+        "v_measures": [
+          0.466626,
+          0.410738,
+          0.467715,
+          0.399806,
+          0.436526,
+          0.463005,
+          0.452834,
+          0.428845,
+          0.435352,
+          0.42131
+        ],
+        "main_score": 0.438276,
+        "hf_subset": "default",
+        "languages": [
+          "vie-Latn"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 81.13546848297119,
+  "kg_co2_emissions": null,
+  "date": 1783225435.562783
+}

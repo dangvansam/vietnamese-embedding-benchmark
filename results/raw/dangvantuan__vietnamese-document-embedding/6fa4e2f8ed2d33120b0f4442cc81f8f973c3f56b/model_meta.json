@@ -1,0 +1,40 @@
+{
+    "loader_kwargs": {},
+    "name": "dangvantuan/vietnamese-document-embedding",
+    "revision": "6fa4e2f8ed2d33120b0f4442cc81f8f973c3f56b",
+    "release_date": "2024-08-15",
+    "languages": null,
+    "n_parameters": 305368320,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 192036864,
+    "memory_usage_mb": 1165,
+    "max_tokens": 8192,
+    "embed_dim": null,
+    "license": "apache-2.0",
+    "open_weights": null,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/dangvantuan/vietnamese-document-embedding",
+    "similarity_fn_name": "cosine",
+    "use_instructions": null,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "loader": "sentence_transformers_loader",
+    "is_cross_encoder": false
+}

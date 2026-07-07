@@ -1,0 +1,40 @@
+{
+    "loader_kwargs": {},
+    "name": "microsoft/harrier-oss-v1-0.6b",
+    "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+    "release_date": "2026-03-30",
+    "languages": null,
+    "n_parameters": 596049920,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 155582464,
+    "memory_usage_mb": 1137,
+    "max_tokens": 32768,
+    "embed_dim": 1024,
+    "license": "mit",
+    "open_weights": null,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/microsoft/harrier-oss-v1-0.6b",
+    "similarity_fn_name": "cosine",
+    "use_instructions": null,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "loader": "sentence_transformers_loader",
+    "is_cross_encoder": false
+}

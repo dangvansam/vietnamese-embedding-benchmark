@@ -1,0 +1,40 @@
+{
+    "loader_kwargs": {},
+    "name": "huyydangg/DEk21_hcmute_embedding",
+    "revision": "517f1af7dd04a57194f1de2990f0c6ede0a3109b",
+    "release_date": "2025-01-25",
+    "languages": null,
+    "n_parameters": 134998272,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 49152768,
+    "memory_usage_mb": 515,
+    "max_tokens": 258,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": null,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "ONNX",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/huyydangg/DEk21_hcmute_embedding",
+    "similarity_fn_name": "cosine",
+    "use_instructions": null,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "loader": "sentence_transformers_loader",
+    "is_cross_encoder": false
+}

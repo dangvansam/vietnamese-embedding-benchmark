@@ -1,0 +1,40 @@
+{
+    "loader_kwargs": {},
+    "name": "Snowflake/snowflake-arctic-embed-l-v2.0",
+    "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+    "release_date": "2024-11-08",
+    "languages": null,
+    "n_parameters": 567754752,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 256002048,
+    "memory_usage_mb": 2166,
+    "max_tokens": 8194,
+    "embed_dim": 1024,
+    "license": "apache-2.0",
+    "open_weights": null,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "ONNX",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0",
+    "similarity_fn_name": "cosine",
+    "use_instructions": null,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "loader": "sentence_transformers_loader",
+    "is_cross_encoder": false
+}

@@ -1,0 +1,27 @@
+{
+  "dataset_revision": "bc89f0401983c456b609f7fb324278f346b2cccf",
+  "task_name": "SICK-R-VN",
+  "mteb_version": "2.10.11",
+  "scores": {
+    "test": [
+      {
+        "pearson": 0.765681,
+        "spearman": 0.734864,
+        "cosine_pearson": 0.765681,
+        "cosine_spearman": 0.734872,
+        "manhattan_pearson": 0.730787,
+        "manhattan_spearman": 0.733654,
+        "euclidean_pearson": 0.73069,
+        "euclidean_spearman": 0.734862,
+        "main_score": 0.734872,
+        "hf_subset": "default",
+        "languages": [
+          "vie-Latn"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 31.821768045425415,
+  "kg_co2_emissions": null,
+  "date": 1783215927.600803
+}

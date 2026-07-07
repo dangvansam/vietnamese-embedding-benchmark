@@ -1,0 +1,39 @@
+{
+    "loader_kwargs": {},
+    "name": "mainguyen9/vietlegal-harrier-0.6b",
+    "revision": "91a0e1ebe4b63b4475bbae40658b8ca9231bea74",
+    "release_date": "2026-04-04",
+    "languages": null,
+    "n_parameters": 596049920,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 155582464,
+    "memory_usage_mb": 2274,
+    "max_tokens": 32768,
+    "embed_dim": 1024,
+    "license": "apache-2.0",
+    "open_weights": null,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/mainguyen9/vietlegal-harrier-0.6b",
+    "similarity_fn_name": "cosine",
+    "use_instructions": null,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "loader": "sentence_transformers_loader",
+    "is_cross_encoder": false
+}

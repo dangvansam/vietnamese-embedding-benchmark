@@ -1,0 +1,97 @@
+[
+  {
+    "model": "Qwen/Qwen3-Embedding-4B",
+    "ndcg_at_10_avg": 52.7,
+    "n_tasks": 24
+  },
+  {
+    "model": "Snowflake/snowflake-arctic-embed-l-v2.0",
+    "ndcg_at_10_avg": 48.8,
+    "n_tasks": 24
+  },
+  {
+    "model": "aisingapore/SEA-LION-E5-Embedding-600M",
+    "ndcg_at_10_avg": 48.4,
+    "n_tasks": 24
+  },
+  {
+    "model": "google/embeddinggemma-300m",
+    "ndcg_at_10_avg": 47.23,
+    "n_tasks": 24
+  },
+  {
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "ndcg_at_10_avg": 45.87,
+    "n_tasks": 24
+  },
+  {
+    "model": "BAAI/bge-m3",
+    "ndcg_at_10_avg": 45.53,
+    "n_tasks": 24
+  },
+  {
+    "model": "GreenNode/GreenNode-Embedding-Large-VN-Mixed-V1",
+    "ndcg_at_10_avg": 45.02,
+    "n_tasks": 24
+  },
+  {
+    "model": "mainguyen9/vietlegal-harrier-0.6b",
+    "ndcg_at_10_avg": 43.62,
+    "n_tasks": 24
+  },
+  {
+    "model": "Alibaba-NLP/gte-multilingual-base",
+    "ndcg_at_10_avg": 43.49,
+    "n_tasks": 24
+  },
+  {
+    "model": "GreenNode/GreenNode-Embedding-Large-VN-V1",
+    "ndcg_at_10_avg": 42.75,
+    "n_tasks": 24
+  },
+  {
+    "model": "dangvantuan/vietnamese-document-embedding",
+    "ndcg_at_10_avg": 42.09,
+    "n_tasks": 24
+  },
+  {
+    "model": "AITeamVN/Vietnamese_Embedding_v2",
+    "ndcg_at_10_avg": 40.68,
+    "n_tasks": 24
+  },
+  {
+    "model": "microsoft/harrier-oss-v1-0.6b",
+    "ndcg_at_10_avg": 40.25,
+    "n_tasks": 24
+  },
+  {
+    "model": "AITeamVN/Vietnamese_Embedding",
+    "ndcg_at_10_avg": 40.23,
+    "n_tasks": 24
+  },
+  {
+    "model": "intfloat/multilingual-e5-large-instruct",
+    "ndcg_at_10_avg": 35.86,
+    "n_tasks": 24
+  },
+  {
+    "model": "Snowflake/snowflake-arctic-embed-m-v2.0",
+    "ndcg_at_10_avg": 33.48,
+    "n_tasks": 24
+  },
+  {
+    "model": "huyydangg/DEk21_hcmute_embedding",
+    "ndcg_at_10_avg": 28.32,
+    "n_tasks": 24
+  },
+  {
+    "model": "dangvantuan/vietnamese-embedding",
+    "ndcg_at_10_avg": 17.72,
+    "n_tasks": 24
+  },
+  {
+    "model": "keepitreal/vietnamese-sbert",
+    "ndcg_at_10_avg": 16.59,
+    "n_tasks": 24
+  }
+]
