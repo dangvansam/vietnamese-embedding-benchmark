@@ -20,9 +20,6 @@ Kết quả trong repo này **không thể so sánh trực tiếp** với public
    với config đã patch thủ công** (`model_type: "Vietnamese"` → `"new"`) vì kiến trúc gốc giống
    hệt Alibaba GTE nhưng bị đặt tên tùy chỉnh khiến TEI không nhận diện được. Cấu trúc model
    không đổi, chỉ đổi nhãn kiến trúc để tương thích runtime.
-4. `jinaai/jina-embeddings-v3`, `jinaai/jina-embeddings-v4` bị loại khỏi benchmark do không
-   tương thích với vLLM (kiến trúc không được hỗ trợ) và không dùng được flash_attn trong môi
-   trường này.
 
 → Đây là benchmark **nội bộ, dùng để so sánh tương đối** giữa các model cho mục đích chọn
 model embedding cho RAG Chatbot tiếng Việt, không phải submission chính thức lên MTEB.
@@ -71,9 +68,7 @@ bổ sung trên HF Hub.
    candidate/query), `SciDocsRR-VN` (995 query, ≤49 candidate/query),
    `StackOverflowDupQuestions-VN` (2130 query, ≤30 candidate/query). Không chạy Retrieval trực
    tiếp bằng reranker (corpus mỗi task đã nhỏ sẵn, không cần subsample).
-2. **`Qwen/Qwen3-Reranker-8B` bị loại khỏi benchmark** (giới hạn ở model ≤4B tham số để phù hợp
-   ngân sách GPU dùng chung với workload khác).
-3. `AITeamVN/Vietnamese_Reranker` và `Alibaba-NLP/gte-multilingual-reranker-base` được serve qua
+2. `AITeamVN/Vietnamese_Reranker` và `Alibaba-NLP/gte-multilingual-reranker-base` được serve qua
    TEI từ **bản tải cục bộ đã patch** thay vì tải trực tiếp từ Hub trong container:
    - `AITeamVN/Vietnamese_Reranker`: repo gốc chỉ có `sentencepiece.bpe.model` (slow tokenizer),
      thiếu `tokenizer.json` mà TEI cần → tải các file gốc về, convert fast tokenizer bằng
@@ -83,11 +78,11 @@ bổ sung trên HF Hub.
      chừng ("error decoding response body"), sau đó fallback sang `pytorch_model.bin` — file này
      không tồn tại trong repo nên 404. Fix bằng cách tải sẵn `model.safetensors` qua `curl` (ổn
      định hơn network layer của `huggingface_hub`/TEI trong môi trường này) rồi mount local.
-4. `Qwen/Qwen3-Reranker-{0.6B,4B}` chạy qua vLLM với `--runner pooling` +
+3. `Qwen/Qwen3-Reranker-{0.6B,4B}` chạy qua vLLM với `--runner pooling` +
    `--hf-overrides '{"architectures": ["Qwen3ForSequenceClassification"], "classifier_from_token": ["no", "yes"], "is_original_qwen3_reranker": true}'`
    + `--chat-template templates/qwen3_reranker.jinja` (chat template gốc từ repo vLLM, bind-mount
    vào container thay vì tin vào path có sẵn trong image, tránh lệch version).
-5. Model không có trong registry của `mteb` (`AITeamVN/Vietnamese_Reranker`,
+4. Model không có trong registry của `mteb` (`AITeamVN/Vietnamese_Reranker`,
    `Alibaba-NLP/gte-multilingual-reranker-base`, `Qwen/Qwen3-Reranker-{0.6B,4B}`) được resolve
    metadata qua `curl` tới HF REST API thay vì `ModelMeta.from_hub()` — gọi trực tiếp
    `huggingface_hub` để quét metadata safetensors bị treo (quan sát thực tế: treo hơn 40 phút)
@@ -114,29 +109,27 @@ MTEB.
 - Kết hợp với `Qwen/Qwen3-Embedding-4B` (retriever) + `Qwen/Qwen3-Reranker-4B` (reranker) cho
   pipeline RAG chất lượng cao nhất trong benchmark này.
 
-## Cấu trúc repo
+### Tốc độ xử lý (tham khảo)
 
-```
-results/
-  vnmteb_final_results.csv          # Bảng xếp hạng tổng hợp — Embedding (Retrieval)
-  vnmteb_final_results.json
-  vnmteb_reranking_results.csv      # Bảng xếp hạng tổng hợp — Reranking
-  vnmteb_reranking_results.json
-  raw/                              # Kết quả thô Embedding, từng task/model (MTEB TaskResult)
-    <model_name>/<revision>/<TaskName>.json
-  raw_reranking/                    # Kết quả thô Reranking, từng task/model (MTEB TaskResult)
-    <model_name>/<revision>/<TaskName>.json
-scripts/
-  benchmark_vnmteb.py                    # Orchestrator Embedding: multi-slot, multi-GPU scheduler
-  worker_evaluate.py                     # Worker Embedding qua sentence-transformers/torch trực tiếp
-  worker_evaluate_docker.py              # Worker Embedding qua Docker + vLLM
-  worker_evaluate_tei.py                 # Worker Embedding qua Docker + Text Embeddings Inference (TEI)
-  benchmark_reranking.py                 # Orchestrator Reranking: multi-slot, multi-GPU scheduler
-  worker_evaluate_docker_reranking.py    # Worker Reranking qua Docker + vLLM (CrossEncoderProtocol)
-  worker_evaluate_tei_reranking.py       # Worker Reranking qua Docker + TEI (CrossEncoderProtocol)
-  templates/
-    qwen3_reranker.jinja                 # Chat template cho Qwen3-Reranker qua vLLM
-```
+Tổng thời gian chạy hết 3 task Reranking (3.411 query, ~76.680 cặp query-document), tính từ lúc
+khởi động container tới lúc hoàn tất — **không phải** thông lượng suy luận thuần túy (đã bao gồm
+thời gian tải model, warm-up server, và HTTP round-trip cho từng query). Đo trên GPU dùng chung
+với workload khác đang chạy song song nên chỉ mang tính tham khảo tương đối, không phải benchmark
+thông lượng cô lập:
+
+| Model | Tổng thời gian | Query/s (trung bình) | Thời gian/query |
+|-------|----------------|-----------------------|------------------|
+| jinaai/jina-reranker-v2-base-multilingual | 76s | 44.9 | 22ms |
+| Alibaba-NLP/gte-multilingual-reranker-base | 304s | 11.2 | 89ms |
+| BAAI/bge-reranker-v2-m3 | 707s | 4.8 | 207ms |
+| Qwen/Qwen3-Reranker-4B | 733s | 4.7 | 220ms |
+| AITeamVN/Vietnamese_Reranker | 1109s | 3.1 | 325ms |
+| Qwen/Qwen3-Reranker-0.6B | 1521s | 2.2 | 446ms |
+
+`jina-reranker-v2-base-multilingual` nhanh vượt trội (model nhỏ, 278M tham số) — đáng cân nhắc
+cho use case cần latency thấp dù MAP thấp hơn Qwen3-Reranker một chút.
+
+---
 
 ## Cách chạy lại
 
