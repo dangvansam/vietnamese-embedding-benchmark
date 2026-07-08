@@ -1,0 +1,39 @@
+{
+    "loader_kwargs": {},
+    "name": "AITeamVN/Vietnamese_Reranker",
+    "revision": "f536976248403314225d7fdfdbc87f0e9516a54e",
+    "release_date": "2025-04-30",
+    "languages": null,
+    "n_parameters": 567755777,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 256002048,
+    "memory_usage_mb": 2166,
+    "max_tokens": 8194,
+    "embed_dim": 1024,
+    "license": "apache-2.0",
+    "open_weights": null,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/AITeamVN/Vietnamese_Reranker",
+    "similarity_fn_name": "cosine",
+    "use_instructions": null,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "cross-encoder"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "loader": "CrossEncoderWrapper",
+    "is_cross_encoder": true
+}

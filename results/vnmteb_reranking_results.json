@@ -1,0 +1,57 @@
+{
+  "models": [
+    {
+      "model": "Qwen/Qwen3-Reranker-4B",
+      "map_avg": 69.1,
+      "n_tasks": 3,
+      "SciDocsRR-VN": 89.19,
+      "AskUbuntuDupQuestions-VN": 63.22,
+      "StackOverflowDupQuestions-VN": 54.88
+    },
+    {
+      "model": "Qwen/Qwen3-Reranker-0.6B",
+      "map_avg": 65.52,
+      "n_tasks": 3,
+      "SciDocsRR-VN": 84.09,
+      "AskUbuntuDupQuestions-VN": 60.74,
+      "StackOverflowDupQuestions-VN": 51.73
+    },
+    {
+      "model": "BAAI/bge-reranker-v2-m3",
+      "map_avg": 63.59,
+      "n_tasks": 3,
+      "SciDocsRR-VN": 80.12,
+      "AskUbuntuDupQuestions-VN": 62.37,
+      "StackOverflowDupQuestions-VN": 48.28
+    },
+    {
+      "model": "jinaai/jina-reranker-v2-base-multilingual",
+      "map_avg": 62.88,
+      "n_tasks": 3,
+      "SciDocsRR-VN": 76.42,
+      "AskUbuntuDupQuestions-VN": 61.27,
+      "StackOverflowDupQuestions-VN": 50.94
+    },
+    {
+      "model": "Alibaba-NLP/gte-multilingual-reranker-base",
+      "map_avg": 62.35,
+      "n_tasks": 3,
+      "SciDocsRR-VN": 79.59,
+      "AskUbuntuDupQuestions-VN": 60.27,
+      "StackOverflowDupQuestions-VN": 47.19
+    },
+    {
+      "model": "AITeamVN/Vietnamese_Reranker",
+      "map_avg": 57.18,
+      "n_tasks": 3,
+      "SciDocsRR-VN": 69.13,
+      "AskUbuntuDupQuestions-VN": 58.93,
+      "StackOverflowDupQuestions-VN": 43.48
+    }
+  ],
+  "tasks": [
+    "SciDocsRR-VN",
+    "AskUbuntuDupQuestions-VN",
+    "StackOverflowDupQuestions-VN"
+  ]
+}

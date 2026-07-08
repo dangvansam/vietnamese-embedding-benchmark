@@ -1,0 +1,45 @@
+{
+    "loader_kwargs": {
+        "fp_options": "float16"
+    },
+    "name": "jinaai/jina-reranker-v2-base-multilingual",
+    "revision": "126747772a932960028d9f4dc93bd5d9c4869be4",
+    "release_date": "2024-09-26",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": null,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": 531.0,
+    "max_tokens": null,
+    "embed_dim": null,
+    "license": null,
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers",
+        "ONNX",
+        "safetensors"
+    ],
+    "reference": null,
+    "similarity_fn_name": null,
+    "use_instructions": null,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "cross-encoder"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "loader": "JinaReranker",
+    "is_cross_encoder": true
+}
