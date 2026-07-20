@@ -131,6 +131,37 @@ cho use case cần latency thấp dù MAP thấp hơn Qwen3-Reranker một chút
 
 ---
 
+## Phần 3 — Zalo Legal Text Retrieval (bổ sung)
+
+Benchmark bổ sung trên task `ZacLegalTextRetrieval`
+([GreenNode/zalo-ai-legal-text-retrieval-vn](https://huggingface.co/datasets/GreenNode/zalo-ai-legal-text-retrieval-vn),
+split `test`) — **không nằm trong 24 task** đã chạy ở Phần 1, chạy riêng để so sánh chất lượng
+retrieval trên domain pháp lý (Zalo AI Challenge legal corpus).
+
+### Kết quả
+
+| Model | NDCG@10 | NDCG@1 | NDCG@5 | Recall@10 | MAP@10 | MRR@10 |
+|-------|--------:|-------:|-------:|----------:|-------:|-------:|
+| Qwen/Qwen3-Embedding-4B | 0.8038 | 0.6624 | 0.7916 | 0.9359 | 0.7605 | 0.7613 |
+| Qwen/Qwen3-Embedding-0.6B | 0.7351 | 0.5698 | 0.7191 | 0.8915 | 0.6839 | 0.6844 |
+| dxtech-asia/deepx-embedding-v09 | — | — | — | — | — | — |
+
+`dxtech-asia/deepx-embedding-v09` **không load được**: đây không phải checkpoint chuẩn
+HF/sentence-transformers mà dùng kiến trúc hybrid tùy biến (GLA/Mamba2 + ColBERT head, custom
+`modeling/` code trên repo), và yêu cầu file token-embedding đông cứng
+`pretrained/gemma4_e2b_embed.pt` (trích từ Gemma-4 E2B) — file này **không có trong repo** trên
+Hub, nên không có cách nào load kể cả viết wrapper thủ công. Có vẻ là checkpoint chưa hoàn chỉnh
+tại thời điểm benchmark.
+
+Kết quả nhất quán với xếp hạng ở Phần 1: `Qwen/Qwen3-Embedding-4B` vượt trội hơn bản `0.6B`
+khoảng +6.9 điểm NDCG@10 trên domain pháp lý riêng biệt này.
+
+Raw results: [`results/raw/Qwen__Qwen3-Embedding-4B/.../ZacLegalTextRetrieval.json`](results/raw/Qwen__Qwen3-Embedding-4B),
+[`results/raw/Qwen__Qwen3-Embedding-0.6B/.../ZacLegalTextRetrieval.json`](results/raw/Qwen__Qwen3-Embedding-0.6B),
+CSV tổng hợp: [`results/zalo_legal_retrieval_results.csv`](results/zalo_legal_retrieval_results.csv).
+
+---
+
 ## Cách chạy lại
 
 Yêu cầu: [MTEB](https://github.com/embeddings-benchmark/mteb) đã cài đặt, GPU NVIDIA, Docker
